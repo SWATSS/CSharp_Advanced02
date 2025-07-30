@@ -1,4 +1,6 @@
-﻿namespace CSharp_Advanced02
+﻿using CSharp_Advanced02.Classes;
+
+namespace CSharp_Advanced02
 {
     internal class Program
     {
@@ -35,29 +37,43 @@
             #endregion
 
             #region 2. Given a number N and an array of N numbers. Determine if it's palindrome or not.
-            Console.Write("Size Of Arry: ");
-            int.TryParse(Console.ReadLine(), out var s);
-            int[] numbers = new int[s];
-            for (int i = 0; i < numbers.Length; i++)
-            {
-                Console.Write($"Numbers[{i + 1}]: ");
-                int.TryParse(Console.ReadLine(), out var v);
-                numbers[i] = v;
-            }
+            //Console.Write("Size Of Arry: ");
+            //int.TryParse(Console.ReadLine(), out var s);
+            //int[] numbers = new int[s];
+            //for (int i = 0; i < numbers.Length; i++)
+            //{
+            //    Console.Write($"Numbers[{i + 1}]: ");
+            //    int.TryParse(Console.ReadLine(), out var v);
+            //    numbers[i] = v;
+            //}
 
-            bool isPalindrom = true;
-            for (int i = 0; i < numbers.Length / 2; i++)
-            {
-                if (numbers[i] != numbers[numbers.Length - i - 1])
-                {
-                    isPalindrom = false;
-                    break;
-                }
-            }
-            Console.WriteLine();
-            Console.WriteLine(isPalindrom ? "Yes" : "No");
-
+            //bool isPalindrom = true;
+            //for (int i = 0; i < numbers.Length / 2; i++)
+            //{
+            //    if (numbers[i] != numbers[numbers.Length - i - 1])
+            //    {
+            //        isPalindrom = false;
+            //        break;
+            //    }
+            //}
+            //Console.WriteLine();
+            //Console.WriteLine(isPalindrom ? "Yes" : "No");
             #endregion
+
+            Queue<int> queue = new Queue<int>();
+            Console.Write("Enter Numbers Of Elements in Queue: ");
+            int.TryParse(Console.ReadLine(), out int q);
+            for (int i = 0; i < q; i++)
+            {
+                Console.Write($"{i + 1}: ");
+                int.TryParse(Console.ReadLine(), out int v);
+                queue.Enqueue(v);
+            }
+            ReverseQueue.reverseQueue(queue);
+            foreach (int i in queue)
+            {
+                Console.Write(i + ",");
+            }
         }
     }
 }
