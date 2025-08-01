@@ -78,12 +78,31 @@ namespace CSharp_Advanced02
             #endregion
 
             #region 4. Given a Stack, implement a function to check if a string of parentheses is balanced using a stack.
-            Console.Write("Enter Parentheses to Check: ");
-            string s = Console.ReadLine();
-            string isBalanced = Parentheses.IsBalanced(s) ? "Balanced" : "Is not Balanced";
-            Console.Clear();
-            Console.WriteLine(isBalanced); 
+            //Console.Write("Enter Parentheses to Check: ");
+            //string s = Console.ReadLine();
+            //string isBalanced = Parentheses.IsBalanced(s) ? "Balanced" : "Is not Balanced";
+            //Console.Clear();
+            //Console.WriteLine(isBalanced); 
             #endregion
+
+            #region 5. Given an array, implement a function to remove duplicate elements from an array.
+            //int[] nums = { 1, 2, 2, 3, 1, 4 };
+            //int[] numsAfter = RemoveDuplicate.removeD(nums);
+            //foreach (int n in numsAfter)
+            //{
+            //    Console.WriteLine(n);
+            //} 
+            #endregion
+
+            #region 6. Given an array list , implement a function to remove all odd numbers from it.
+            int[] nums = { 1, 2, 3, 4, 5, 6 };
+            int[] evens = RemoveOdd.OddRemove(nums);
+            foreach (int n in evens)
+            {
+                Console.WriteLine(n);
+            }             
+            #endregion
+
         }
     }
 }
