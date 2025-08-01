@@ -60,20 +60,30 @@ namespace CSharp_Advanced02
             //Console.WriteLine(isPalindrom ? "Yes" : "No");
             #endregion
 
-            Queue<int> queue = new Queue<int>();
-            Console.Write("Enter Numbers Of Elements in Queue: ");
-            int.TryParse(Console.ReadLine(), out int q);
-            for (int i = 0; i < q; i++)
-            {
-                Console.Write($"{i + 1}: ");
-                int.TryParse(Console.ReadLine(), out int v);
-                queue.Enqueue(v);
-            }
-            ReverseQueue.reverseQueue(queue);
-            foreach (int i in queue)
-            {
-                Console.Write(i + ",");
-            }
+            #region 3. Given a Queue, implement a function to reverse the elements of a queue using a stack.
+            //Queue<int> queue = new Queue<int>();
+            //Console.Write("Enter Numbers Of Elements in Queue: ");
+            //int.TryParse(Console.ReadLine(), out int q);
+            //for (int i = 0; i < q; i++)
+            //{
+            //    Console.Write($"{i + 1}: ");
+            //    int.TryParse(Console.ReadLine(), out int v);
+            //    queue.Enqueue(v);
+            //}
+            //ReverseQueue.reverseQueue(queue);
+            //foreach (int i in queue)
+            //{
+            //    Console.Write(i + ",");
+            //} 
+            #endregion
+
+            #region 4. Given a Stack, implement a function to check if a string of parentheses is balanced using a stack.
+            Console.Write("Enter Parentheses to Check: ");
+            string s = Console.ReadLine();
+            string isBalanced = Parentheses.IsBalanced(s) ? "Balanced" : "Is not Balanced";
+            Console.Clear();
+            Console.WriteLine(isBalanced); 
+            #endregion
         }
     }
 }
