@@ -165,62 +165,71 @@ namespace CSharp_Advanced02
             #endregion
 
             #region 10. Given an ArrayList of integers and a target sum, find if there is a contiguous sub list that sums up to the target.
-            ArrayList array = new ArrayList();
-            Console.WriteLine("Size of Arry: ");
-            int.TryParse(Console.ReadLine(), out int s1);
-            Console.WriteLine("Set Values Of Arry: ");
-            for (int i = 0; i < s1; i++)
-            {
-                Console.Write($"{i + 1}: ");
-                int.TryParse(Console.ReadLine(), out int v);
-                array.Add(v);
-            }
+            //ArrayList array = new ArrayList();
+            //Console.WriteLine("Size of Arry: ");
+            //int.TryParse(Console.ReadLine(), out int s1);
+            //Console.WriteLine("Set Values Of Arry: ");
+            //for (int i = 0; i < s1; i++)
+            //{
+            //    Console.Write($"{i + 1}: ");
+            //    int.TryParse(Console.ReadLine(), out int v);
+            //    array.Add(v);
+            //}
 
-            Console.Clear();
+            //Console.Clear();
 
-            Console.Write("Enter the target sum: ");
-            int.TryParse(Console.ReadLine(), out int value);
+            //Console.Write("Enter the target sum: ");
+            //int.TryParse(Console.ReadLine(), out int value);
 
-            bool found = false;
+            //bool found = false;
 
-            for (int start = 0; start < array.Count; start++)
-            {
-                int sum = 0;
-                ArrayList subList = new ArrayList();
+            //for (int start = 0; start < array.Count; start++)
+            //{
+            //    int sum = 0;
+            //    ArrayList subList = new ArrayList();
 
-                for (int end = start; end < array.Count; end++)
-                {
-                    int current = (int)array[end];
-                    sum += current;
-                    subList.Add(current);
+            //    for (int end = start; end < array.Count; end++)
+            //    {
+            //        int current = (int)array[end];
+            //        sum += current;
+            //        subList.Add(current);
 
-                    if (sum == value)
-                    {
-                        for (int i = 0; i < subList.Count; i++)
-                        {
-                            Console.Write(subList[i]);
-                            if (i < subList.Count - 1) Console.Write(", ");
-                        }
-                        Console.WriteLine("]");
-                        found = true;
-                        break;
-                    }
-                    else if (sum > value)
-                    {
-                        break;
-                    }
-                }
+            //        if (sum == value)
+            //        {
+            //            for (int i = 0; i < subList.Count; i++)
+            //            {
+            //                Console.Write(subList[i]);
+            //                if (i < subList.Count - 1) Console.Write(", ");
+            //            }
+            //            Console.WriteLine("]");
+            //            found = true;
+            //            break;
+            //        }
+            //        else if (sum > value)
+            //        {
+            //            break;
+            //        }
+            //    }
 
-                if (found)
-                    break;
-            }
+            //    if (found)
+            //        break;
+            //}
 
-            if (!found)
-                Console.WriteLine("No Sublist Found With the Target Sum.");
-
-
+            //if (!found)
+            //    Console.WriteLine("No Sublist Found With the Target Sum.");
             #endregion
 
+            #region 11. Given a queue reverse first K elements of a queue, keeping the remaining elements in the same order
+            Queue<int> q = new Queue<int>(new int[] { 1, 2, 3, 4, 5 });
+            Queue<int> result = ReverseKQueue.ReverseFirstK(q, 3);
+            Console.Write('[');
+            for (int i = 0; i < q.Capacity; i++)
+            {
+                Console.Write(i);
+                if (i + 1 != q.Count) Console.Write(',');
+            }
+            Console.Write(']');
+            #endregion
 
         }
     }
