@@ -105,15 +105,23 @@ namespace CSharp_Advanced02
             #endregion
 
             #region 7. Implement a queue that can hold different data types. 
-            Queue<object> queue = new Queue<object>();
-            queue.Enqueue(1);
-            queue.Enqueue("Apple");
-            queue.Enqueue(5.28);
-            foreach (var item in queue)
-            {
-                Console.WriteLine(item);
-            } 
+            //Queue<object> queue = new Queue<object>();
+            //queue.Enqueue(1);
+            //queue.Enqueue("Apple");
+            //queue.Enqueue(5.28);
+            //foreach (var item in queue)
+            //{
+            //    Console.WriteLine(item);
+            //} 
             #endregion
+
+            #region 8. Create a function that pushes a series of integers onto a stack. 
+            //Stack<int> numbers = new Stack<int>(new int[] { 10, 20, 30, 40, 50, 60, 70 });
+            //StackCheck.StackCh(numbers, 30); 
+            #endregion
+
+
+
 
 
         }
