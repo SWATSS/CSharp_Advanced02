@@ -1,4 +1,5 @@
 ﻿using CSharp_Advanced02.Classes;
+using System;
 
 namespace CSharp_Advanced02
 {
@@ -95,13 +96,25 @@ namespace CSharp_Advanced02
             #endregion
 
             #region 6. Given an array list , implement a function to remove all odd numbers from it.
-            int[] nums = { 1, 2, 3, 4, 5, 6 };
-            int[] evens = RemoveOdd.OddRemove(nums);
-            foreach (int n in evens)
-            {
-                Console.WriteLine(n);
-            }             
+            //int[] nums = { 1, 2, 3, 4, 5, 6 };
+            //int[] evens = RemoveOdd.OddRemove(nums);
+            //foreach (int n in evens)
+            //{
+            //    Console.WriteLine(n);
+            //}             
             #endregion
+
+            #region 7. Implement a queue that can hold different data types. 
+            Queue<object> queue = new Queue<object>();
+            queue.Enqueue(1);
+            queue.Enqueue("Apple");
+            queue.Enqueue(5.28);
+            foreach (var item in queue)
+            {
+                Console.WriteLine(item);
+            } 
+            #endregion
+
 
         }
     }
