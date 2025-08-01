@@ -120,8 +120,48 @@ namespace CSharp_Advanced02
             //StackCheck.StackCh(numbers, 30); 
             #endregion
 
+            #region 9. Given two arrays, find their intersection. Each element in the result should appear as many times as it shows in both arrays.
+            //Console.Write("Enter size of first array: ");
+            //int.TryParse(Console.ReadLine(), out int s1);
+            //List<int> list1 = new List<int>();
 
+            //Console.Write("Enter size of second array: ");
+            //int.TryParse(Console.ReadLine(), out int s2);
+            //List<int> list2 = new List<int>();
 
+            //Console.Clear();
+
+            //Console.WriteLine("Set Values Of First Arry: ");
+            //for (int i = 0; i < s1; i++)
+            //{
+            //    Console.Write($"{i + 1}: ");
+            //    int.TryParse(Console.ReadLine(), out int v);
+            //    list1.Add(v);
+            //}
+            //Console.Clear();
+            //Console.WriteLine("Set Values Of Second Arry: ");
+            //for (int i = 0; i < s2; i++)
+            //{
+            //    Console.Write($"{i + 1}: ");
+            //    int.TryParse(Console.ReadLine(), out int v);
+            //    list2.Add(v);
+            //}
+
+            //List<int> result = new List<int>();
+            //foreach (int num in list1)
+            //{
+            //    if(list2.Contains(num))
+            //    {
+            //        result.Add(num);
+            //        list2.Remove(num);
+            //    }
+            //}
+            //foreach (int num in result)
+            //{
+            //    Console.Write(num);
+            //    Console.Write(',');
+            //} 
+            #endregion
 
 
         }
